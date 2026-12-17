@@ -36,7 +36,7 @@
 </head>
 <body>
 <form id="fiche" class="page" autocomplete="on">
-  <header><img src="logo.png" alt="Logo"></header>
+  <header><img src="logo.jpg" alt="Logo"></header>
   <h1>FICHE DESCRIPTIVE DE L’EXPLOITATION</h1>
 
   <h2>Identification responsable exploitation</h2>
@@ -115,7 +115,7 @@ lignes('t-charges','Charges',['Location','Électricité','Eau','Téléphone/Inte
 lignes('t-preoc','Préoccupation',['Ressource eau','Ressource énergétique','Arrosage','Diffusion engrais','Maladie des plantes','Animaux/ insectes','Sécurité/ Intrusions/ Vols','Stockage/ Entreposage','Main-d’œuvre','Autre','Autre'],['']);
 lignes('t-attentes','Attente',['Contrôle & Action','Surveillance','Maîtrise des charges','Rendement production','Autre','Autre','Autre'],['']);
 
-// Tableaux à lignes multiples : regroupés en une cellule par catégorie dans Google Sheets
+// Tableaux à lignes multiples : regroupés en une cellule par catégorie
 function multi(id, key, ncols, n, exemple){
   const t=document.getElementById(id);
   const tb=el('tbody'); tb.dataset.multi=key; t.appendChild(tb);
